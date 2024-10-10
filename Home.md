@@ -1,6 +1,6 @@
 This wiki documents supplementary information necessary for using the `sample-command-tailscaled` example workflow.
 
-## Obtain Tailscale auth key
+# Obtain Tailscale auth key
 
 To connect to a Tailscale network with this Command workflow, you will need to obtain an auth key for non-interactive logins with your Tailscale account. Please see the Tailscale documentation for [more information on auth keys](https://tailscale.com/kb/1085/auth-keys), and in particular, the [Best Practices](https://tailscale.com/kb/1085/auth-keys#best-practices) for using auth keys.
 
