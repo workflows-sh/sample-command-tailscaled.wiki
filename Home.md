@@ -1,5 +1,3 @@
-# Example Workflow: Command with Tailscale Integration
-
 This wiki documents supplementary information necessary for using the `sample-command-tailscaled` example workflow.
 
 ## Obtain Tailscale auth key
