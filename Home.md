@@ -10,5 +10,5 @@ From the [Keys](https://login.tailscale.com/admin/settings/keys) page of the Tai
 2. Configure the key to be *Reusable*
 3. Set the key as *Ephemeral* to ensure the container for your Command workflow is removed from your Tailscale network after it finishes running.
 
-![Screenshot 2024-10-10T135952 - Safari (Keys - Tailscale)@2x](https://github.com/user-attachments/assets/0c85bf1c-882b-4276-82dd-c8900787f314)
+![Screenshot of the Tailscale admin dashboard showing the proper settings to configure for your auth key](https://github.com/user-attachments/assets/0c85bf1c-882b-4276-82dd-c8900787f314)
 
