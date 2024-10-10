@@ -1,7 +1,8 @@
 This wiki documents supplementary information necessary for using the `sample-command-tailscaled` example workflow.
 
-![Example of the sample command being run as-is](https://github.com/user-attachments/assets/5560ad20-1fa8-458f-90ff-3d5aabdbbb9c)
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a6b1f44f-d8c2-4183-939c-9b7cc4071804" alt="Example of the sample command being run as-is" width="60%" />
+</p>
 
 # Obtain Tailscale auth key
 
